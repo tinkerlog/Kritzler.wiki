@@ -23,3 +23,5 @@ This is the bill of material.
 * 33 x M3 nuts
 * 48 x M3 washers
 * 11 x M3x40, must be threaded from top to bottom  
+* 2 x M10x35, for the counterweight 
+* 6 x M10 nuts, for the counterweight
