@@ -5,6 +5,7 @@ This is the bill of material.
 * Arduino
 * Shield with 2 stepper drivers
 * 2 x Pololu stepper driver, [Pololu](http://www.pololu.com/catalog/product/1182)
+* Standard sized servo
 
 ## Hardware
 
@@ -13,3 +14,12 @@ This is the bill of material.
 * 2 x NEMA 17 Stepper Motors, (e.g. [Pololu](http://www.pololu.com/catalog/product/1200))
 * 2 x toothed pulleys, e.g. T2.5, 6mm width, [Mädler] (http://www.maedler.de/Product/1643/1616/986/987.aspx?result=16052200)
 * 6m toothed belt, e.g. T2.5, 6mm width, [Mädler](http://www.maedler.de/Product/1643/1616/945/946.aspx?result=16060000)
+* 4 x M5x16
+* 2 x M5x35
+* 2 x M5 nuts
+* 40 x M5 washers (small)
+* 4 x M5 washers (big, 20mm), used as guidance for the ball bearings
+* 12 x M3x16
+* 33 x M3 nuts
+* 48 x M3 washers
+* 11 x M3x40, must be threaded from top to bottom  
