@@ -25,3 +25,4 @@ This is the bill of material.
 * 11 x M3x40, must be threaded from top to bottom  
 * 2 x M10x35, for the counterweight 
 * 6 x M10 nuts, for the counterweight
+* 2 x ball bearings 625zz
