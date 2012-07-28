@@ -9,4 +9,6 @@ Needed parts:
 * 2 x M5x16
 * 2 x M5 washers
 
-  
+Screw everything together.
+
+![Motor holder](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3433.jpg)
