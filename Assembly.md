@@ -20,3 +20,10 @@ Needed parts:
 * 12 x M3 washers
 
 ![Needed parts](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3434.jpg)
+
+
+![Motor holder](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3436.jpg)
+
+![Motor holder](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3438.jpg)
+
+
