@@ -2,7 +2,7 @@ assembly
 
 # The motor holder
 
-[Needed parts](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3431.jpg)
+![Needed parts](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3431.jpg)
 
 Needed parts:
 * Laser cut motor holder
