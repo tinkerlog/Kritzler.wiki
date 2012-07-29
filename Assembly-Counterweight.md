@@ -7,7 +7,7 @@ Needed parts:
 
 ![counterweight](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3451.jpg)
 
-Gently force the small base plate between the two grippers. If you think it will break if you push further, take a file and make the sluts in the base plate a bit wider.
+Gently force the small base plate between the two grippers. If you think it will break if you push further, take a file and make the slits in the base plate a bit wider.
 
 ![counterweight](https://github.com/tinkerlog/Kritzler/raw/master/doc/img/m_img-3455.jpg)
 
