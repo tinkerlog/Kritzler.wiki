@@ -12,6 +12,11 @@ This is the bill of material.
 * Stackable header, like [Watterott](http://www.watterott.com/de/Stapelbare-Buchsenleisten)
 * 2 * Pololu stepper driver, like [Watterott](http://www.watterott.com/de/Pololu-A4988-Schrittmotortreiber)
 * 2 * 18 pin socket, like [Reichelt](http://www.reichelt.de/Buchsenleisten/MPE-094-1-016/3/index.html?;ACTION=3;LA=2;ARTICLE=119919;GROUPID=3221;artnr=MPE+094-1-016;SID=12UGBo5H8AAAIAAHDY8P8204d47e8426f1a616bca023f5e13c6a6)
+* Jumper, like [Reichelt](http://www.reichelt.de/Stiftleisten/JUMPER-2-54-SW/3/index.html?;ACTION=3;LA=2;ARTICLE=9017;GROUPID=3220;artnr=JUMPER+2%2C54+SW;SID=12UGBo5H8AAAIAAHDY8P8204d47e8426f1a616bca023f5e13c6a6)
+* Header, 1x2, 2.54mm, like [Reichelt](http://www.reichelt.de/Stiftleisten/MPE-087-1-002/3/index.html?;ACTION=3;LA=2;ARTICLE=119879;GROUPID=3220;artnr=MPE+087-1-002;SID=12UGBo5H8AAAIAAHDY8P8204d47e8426f1a616bca023f5e13c6a6)
+* 10k resistor
+* optional: 3 * 5mm LEDs, red, green, blue (for debugging and blinking) with current limiting resistors (470-680 Ohm)
+
 
 ## Hardware
 
