@@ -7,6 +7,12 @@ This is the bill of material.
 * 2 x Pololu stepper driver, [Pololu](http://www.pololu.com/catalog/product/1182)
 * Standard sized servo
 
+## Electronics for the stepper driver shield
+* 2 * 4 Screw terminals, 3.5mm, [Reichelt](http://www.reichelt.de/Leiterplatten-Anschlussklemmen/AKL-059-04/index.html?ACTION=3&GROUPID=3405&ARTICLE=36600&SHOW=1&START=0&OFFSET=500&)
+* Stackable header, like [Watterott](http://www.watterott.com/de/Stapelbare-Buchsenleisten)
+* 2 * Pololu stepper driver, like [Watterott](http://www.watterott.com/de/Pololu-A4988-Schrittmotortreiber)
+* 2 * 18 pin socket, like [Reichelt](http://www.reichelt.de/Buchsenleisten/MPE-094-1-016/3/index.html?;ACTION=3;LA=2;ARTICLE=119919;GROUPID=3221;artnr=MPE+094-1-016;SID=12UGBo5H8AAAIAAHDY8P8204d47e8426f1a616bca023f5e13c6a6)
+
 ## Hardware
 
 * Lasercut pieces (5mm MDF), cut your own at [Ponoko](http://www.ponoko.com/) with this [design](https://github.com/tinkerlog/Kritzler/blob/master/design/laser/kritzler_formulor.svg) 
