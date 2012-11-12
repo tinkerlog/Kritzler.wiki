@@ -8,7 +8,7 @@ This is the bill of material.
 * Standard sized servo
 
 ## Electronics for the stepper driver shield
-* 2 * 4 Screw terminals, 3.5mm, [Reichelt](http://www.reichelt.de/Leiterplatten-Anschlussklemmen/AKL-059-04/index.html?ACTION=3&GROUPID=3405&ARTICLE=36600&SHOW=1&START=0&OFFSET=500&)
+* 2 * 4 Screw terminals, 3.5mm, like [Reichelt](http://www.reichelt.de/Leiterplatten-Anschlussklemmen/AKL-059-04/index.html?ACTION=3&GROUPID=3405&ARTICLE=36600&SHOW=1&START=0&OFFSET=500&) or like this [digikey](http://www.digikey.com/scripts/DkSearch/dksus.dll?x=0&y=0&lang=en&KeyWords=ED1516-ND)
 * Stackable header, like [Watterott](http://www.watterott.com/de/Stapelbare-Buchsenleisten)
 * 2 * Pololu stepper driver, like [Watterott](http://www.watterott.com/de/Pololu-A4988-Schrittmotortreiber)
 * 2 * 18 pin socket, like [Reichelt](http://www.reichelt.de/Buchsenleisten/MPE-094-1-016/3/index.html?;ACTION=3;LA=2;ARTICLE=119919;GROUPID=3221;artnr=MPE+094-1-016;SID=12UGBo5H8AAAIAAHDY8P8204d47e8426f1a616bca023f5e13c6a6)
